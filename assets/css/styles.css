@@ -49,3 +49,16 @@ body.docente main{width:100%;margin:0}
 body.docente{display:block}body.docente header{position:static;height:auto;flex-direction:row;align-items:center;overflow-x:auto}
 body.docente nav{flex-direction:row;flex-wrap:nowrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Ingreso centrado */
+.entrada{min-height:100vh;display:grid;place-items:center;padding:20px;
+background:radial-gradient(600px 400px at 12% 15%,#7c9cff55,transparent),radial-gradient(520px 420px at 90% 85%,#a78bfa55,transparent),linear-gradient(160deg,#eef2ff,#f6f1ff)}
+.tarjeta{width:min(100%,400px);background:#fff;border-radius:22px;padding:36px 32px 28px;text-align:center;box-shadow:0 24px 60px #14274a22;animation:subir .45s ease both}
+.tarjeta .logo{margin:0 auto 14px;background:linear-gradient(135deg,var(--marca),var(--marca2));color:#fff;box-shadow:0 10px 24px #3b5bdb55}
+.tarjeta h1{font-size:1.6rem;margin:0 0 4px}.tarjeta .sub{color:var(--suave);margin:0 0 22px}
+.tarjeta form{text-align:left}.tarjeta h2{text-align:center;font-size:1.1rem}
+.tarjeta input:not([type=checkbox]){padding:12px 14px;width:100%}
+.tarjeta button,.tarjeta .boton{width:100%;padding:13px;margin-top:6px;border-radius:12px}
+.tarjeta .ver{flex-direction:row;align-items:center;gap:8px;font-weight:500;margin:-2px 0 12px}
+.pie{margin:18px 0 0;font-size:.8rem;color:var(--suave);text-align:center}
+@keyframes subir{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){.tarjeta{animation:none}}
