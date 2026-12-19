@@ -30,3 +30,9 @@ function formularioAcceso(titulo, username) {
 
 /** Nivel equivalente de una nota de 0 a 20 (AD 18-20, A 14-17, B 11-13, C 0-10). */
 const nivel = v => v === '' ? '' : /^\d+$/.test(v) ? (v >= 18 ? 'AD' : v >= 14 ? 'A' : v >= 11 ? 'B' : 'C') : v;
+
+/** Promedio de las notas numéricas (se redondea; .5 sube). Devuelve '-' si no hay ninguna. */
+const prom = lista => {
+  const n = lista.filter(x => x !== '' && x !== null && x !== undefined && !isNaN(Number(x))).map(Number);
+  return n.length ? String(Math.round(n.reduce((a, b) => a + b, 0) / n.length)) : '-';
+};
