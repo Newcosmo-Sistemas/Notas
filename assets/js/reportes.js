@@ -23,8 +23,8 @@ async function cargarDashboard() {
 function datosReporte() {
   const filas = $('#rSin').checked ? informe.sinCalificaciones : informe.filas;
   const comps = Object.keys(informe.filas[0]?.notas || {});
-  return { cabecera: ['Código', 'Alumno', 'Aula', 'Grupo', 'Bim.', ...comps],
-    cuerpo: filas.map(f => [f.codigo, f.alumno, f.aula, f.grupo, f.bimestre, ...comps.map(c => f.notas[c] || 'Pendiente')]),
+  return { cabecera: ['Código', 'Alumno', 'Aula', 'Grupo', 'Bim.', ...comps, 'Prom.'],
+    cuerpo: filas.map(f => [f.codigo, f.alumno, f.aula, f.grupo, f.bimestre, ...comps.map(c => f.notas[c] || 'Pendiente'), prom(comps.map(c => f.notas[c]))]),
     distribucion: [['Competencia', '18-20', '14-17', '11-13', '0-10', 'Pendientes'], ...Object.entries(informe.porCompetencia)
       .map(([c, n]) => [c, n.AD, n.A, n.B, n.C, n.pendientes])] };
 }
@@ -75,8 +75,9 @@ $('#libretas').onclick = e => hacer(async () => {
     doc.setFontSize(10); doc.text(COLEGIO.nombre, 14, 10);
     doc.setFontSize(16); doc.text(`Libreta de Inglés ${l.anio}`, 14, 18);
     doc.setFontSize(11); doc.text(`${l.alumno}   |   Código ${l.codigo}`, 14, 25); doc.text(`Aula ${l.aula}   |   ${l.grupo}`, 14, 31);
-    doc.autoTable({ startY: 36, head: [['Competencia', 'Bim. 1', 'Bim. 2', 'Bim. 3', 'Bim. 4']],
-      body: l.competencias.map(k => [k.nombre, ...k.bimestres.map(b => b.calificacion || '-')]) });
+    doc.autoTable({ startY: 36, head: [['Competencia', 'Bim. 1', 'Bim. 2', 'Bim. 3', 'Bim. 4', 'Promedio']],
+      body: [...l.competencias.map(k => [k.nombre, ...k.bimestres.map(b => b.calificacion || '-'), prom(k.bimestres.map(b => b.calificacion))]),
+        ['Promedio', ...[0, 1, 2, 3].map(i => prom(l.competencias.map(k => k.bimestres[i].calificacion))), prom(l.competencias.flatMap(k => k.bimestres.map(b => b.calificacion)))]] });
     const notas = l.competencias.flatMap(k => k.bimestres.filter(b => b.conclusion).map(b => [k.nombre, 'Bim. ' + b.numero, b.conclusion]));
     if (notas.length) doc.autoTable({ head: [['Competencia', 'Bimestre', 'Conclusión descriptiva']], body: notas });
     doc.setFontSize(9); doc.text('Escala vigesimal de 0 a 20. Nota aprobatoria: 11.', 14, 285);
