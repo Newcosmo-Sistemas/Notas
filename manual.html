@@ -1,0 +1,108 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual de la docente | Notas de Inglés</title><link rel="stylesheet" href="assets/css/styles.css"></head><body hidden>
+<header><div class="barra" style="width:100%"><strong><span class="logo mini"></span><span class="colegio" data-colegio></span><small style="display:block;font-weight:400;color:var(--suave)">Manual de la docente</small></strong><nav><a href="docente.html">← Volver al panel</a><button id="imprimir" class="sec">Imprimir o guardar en PDF</button></nav></div></header>
+<main class="manual"><h1>Manual de la docente</h1>
+<p>Guía paso a paso para usar el sistema. Pulsa un título para abrirlo. Este manual es solo para docentes: los alumnos no lo ven.</p>
+
+<details open><summary>1. Primeros pasos</summary>
+<ol><li>Abre el enlace del sistema que te dio tu proveedor. Escribe tu <b>código de institución</b>, tu <b>usuario</b> y tu <b>contraseña temporal</b>.</li>
+<li>La primera vez el sistema te pide crear una contraseña propia: de 8 a 64 caracteres, con letras y números.</li>
+<li>Entrarás a tu panel. El menú de la izquierda tiene: <b>Dashboard</b>, <b>Calificaciones</b>, <b>Alumnos</b>, <b>Configuración</b>, <b>Reportes</b>, <b>Historial</b>, <b>Manual</b> y <b>Contraseña</b>.</li></ol>
+<p><b>Seguridad:</b> la sesión se cierra tras 30 minutos sin actividad o a las 8 horas. Con 5 contraseñas incorrectas seguidas, la cuenta se bloquea 15 minutos. Pulsa <b>Salir</b> al terminar, sobre todo en computadoras compartidas.</p>
+<p><b>Licencia:</b> si tu licencia está por vencer (7 días o menos) verás un aviso amarillo arriba. Si vence, nadie del colegio podrá ingresar hasta renovarla con tu proveedor.</p></details>
+
+<details><summary>2. Preparar el año (Configuración)</summary>
+<h3>Nombre del colegio</h3><p><b>Configuración → Nombre del colegio</b>. Aparece en tu panel, en el de tus alumnos y en los PDF.</p>
+<h3>Crear las aulas</h3>
+<ol><li><b>Crear aulas por lote</b>: elige <i>Primaria y secundaria</i>, solo primaria o solo secundaria, y escribe las secciones, por ejemplo <kbd>A,B,C,D,E,F</kbd>. Se crean, por ejemplo, "3.º Primaria B", cada una con un "Grupo 1". Las que ya existían no se repiten.</li>
+<li>Si solo necesitas algunas, usa <b>Nueva aula</b> (elige grado y sección) en lugar del lote.</li>
+<li>Para desactivar un aula, primero traslada a sus alumnos a otra.</li></ol>
+<h3>Grupos</h3><p>Un aula puede dividirse en grupos (por ejemplo, por nivel de inglés). En la fila del aula, <b>+ grupo</b> crea uno, el nombre del grupo con ✎ lo edita y × lo desactiva.</p>
+<h3>Fechas de los bimestres</h3><p>En <b>Bimestres (fechas)</b> pulsa <b>Editar fechas</b> y pon inicio y fin. El sistema abre por defecto en el bimestre vigente.</p>
+<h3>Copia de seguridad</h3><p><b>Crear respaldo</b> guarda una copia de tu base de datos en el Drive de tu proveedor. Hazlo antes de publicar notas importantes.</p></details>
+
+<details><summary>3. Alumnos</summary>
+<h3>Agregar alumnos</h3>
+<ul><li><b>Uno por uno:</b> elige el aula (y el grupo), escribe apellidos y nombres, y pulsa <b>Agregar alumno</b>.</li>
+<li><b>Con Excel o CSV de un aula:</b> elige el aula y usa <b>Importar</b>. Columna A: apellidos. Columna B: nombres. Los alumnos repetidos (mismo apellido y nombre) se omiten.</li>
+<li><b>Con Excel de varias aulas:</b> primera fila <kbd>Aula</kbd> <kbd>Apellidos</kbd> <kbd>Nombres</kbd> (y <kbd>Grupo</kbd> si lo necesitas). El nombre del aula debe ser igual al del sistema, por ejemplo <i>1.º Primaria A</i>. Si algún aula no coincide, no se importa nada y se te indica cuál corregir.</li></ul>
+<p>Cada alumno recibe un código como <b>ING-2027-0001</b>. Si tu plan tiene un máximo de alumnos, el sistema te avisa al llegar al límite.</p>
+<h3>Crear las cuentas</h3>
+<ol><li>Con el aula elegida, pulsa <b>Crear cuentas del aula</b>.</li>
+<li>Se descarga un archivo <b>credenciales.csv</b> (ábrelo con Excel) con código, alumno, usuario y <b>contraseña temporal</b>. El usuario se forma con la inicial del nombre y el primer apellido, sin tildes: Ana Pérez → <kbd>aperez</kbd>.</li>
+<li><b>Guárdalo en un lugar privado.</b> Las contraseñas no se pueden volver a ver. Si se pierde, usa <b>Nueva clave</b> para ese alumno.</li>
+<li>Entrega a cada alumno solo su usuario y contraseña, junto con el enlace de acceso de tu colegio.</li></ol>
+<h3>Botones de cada alumno</h3>
+<div class="tabla"><table><tr><th>Botón</th><th>Para qué sirve</th></tr>
+<tr><td>Editar</td><td>Corregir apellidos o nombres. Con estado <i>Inactivo</i> el alumno deja de contar y se desactiva su cuenta.</td></tr>
+<tr><td>Trasladar</td><td>Cambiar de aula o grupo. Sus notas lo siguen.</td></tr>
+<tr><td>Usuario/clave</td><td>Cambiar su usuario, generar una contraseña temporal o escribir una nueva. Puedes pedir que la cambie al ingresar.</td></tr>
+<tr><td>Nueva clave</td><td>Generar una contraseña temporal (se muestra una sola vez en el CSV).</td></tr>
+<tr><td>Desactivar / Activar</td><td>Bloquear o permitir el ingreso de ese alumno.</td></tr>
+<tr><td>Crear cuenta</td><td>Aparece si el alumno aún no tiene cuenta.</td></tr></table></div></details>
+
+<details><summary>4. Calificaciones</summary>
+<h3>Registrar notas</h3>
+<ol><li>Entra en <b>Calificaciones</b> y elige <b>aula</b>, <b>grupo</b> y <b>bimestre</b>.</li>
+<li>Escribe la nota de cada competencia (Comunicación, Lectura y Escritura): <b>número entero de 0 a 20</b>. El color cambia según el rango.</li>
+<li>Pulsa <b>Guardar</b> en la fila de un alumno o <b>Guardar todo</b>. Lo guardado queda como <b>borrador</b>: los alumnos todavía no lo ven.</li></ol>
+<p>Si cambias de aula o bimestre con cambios sin guardar, el sistema te avisa.</p>
+<h3>Atajos para ir más rápido</h3>
+<ul><li><kbd>Enter</kbd>: baja a la casilla de abajo en la misma competencia.</li>
+<li><b>Pegar una columna de Excel:</b> copia las notas en Excel, haz clic en la primera casilla y pega. Se reparten hacia abajo. Revisa y guarda.</li>
+<li><b>Aplicar a todos:</b> elige la competencia y la nota, y pulsa <b>Aplicar</b>. Por defecto solo llena las casillas vacías (desmarca <i>Solo vacíos</i> para sobrescribir).</li>
+<li><b>Buscar</b> un alumno por nombre, o marca <b>Solo pendientes</b> para ver a quienes les faltan notas.</li>
+<li><b>✎</b> añade una <b>conclusión descriptiva</b> opcional a una competencia (hasta 500 caracteres). Guárdala junto con la nota.</li></ul>
+<h3>Publicar</h3>
+<ol><li>Cuando estés lista, pulsa <b>Publicar</b>. Se publica <b>el aula completa</b> en ese bimestre.</li>
+<li>Si hay alumnos con notas pendientes, el sistema te pide confirmar. Lo no calificado aparece como <b>Pendiente</b> para el alumno.</li>
+<li>Una vez publicadas, las casillas quedan bloqueadas.</li></ol>
+<h3>Corregir una nota ya publicada</h3><ol><li><b>Ocultar publicación</b>.</li><li>Cambia la nota y guarda.</li><li><b>Publicar</b> de nuevo.</li></ol></details>
+
+<details><summary>5. Seguimiento: dashboard, reportes y libretas</summary>
+<h3>Dashboard</h3><p>Tarjetas con aulas, alumnos y notas registradas o pendientes; cuatro gráficos (distribución, por competencia, comparación entre aulas y evolución por bimestre); y la tabla <b>Alumnos en riesgo</b>: quienes tienen 10 o menos en 2 o más competencias en un mismo bimestre. Los filtros de arriba (bimestre, grado, sección, aula…) aplican a todo.</p>
+<h3>Reportes</h3><p>Filtra por bimestre, grado, sección, aula, grupo, competencia o alumno. Marca <b>Solo con notas pendientes</b> para ver lo que falta. Puedes bajar el resultado en <b>PDF</b> o <b>Excel</b> (incluye el promedio de cada alumno).</p>
+<h3>Libretas en PDF</h3><p>En <b>Reportes</b>, elige un aula (y grupo) o un alumno, y pulsa <b>Libretas PDF</b>: una página por alumno con sus notas de los cuatro bimestres, promedios y conclusiones. Solo incluye notas <b>publicadas</b>, hasta 60 libretas por descarga.</p>
+<h3>Historial</h3><p>Muestra los últimos movimientos: quién registró, corrigió, publicó, creó cuentas o cambió accesos.</p></details>
+
+<details><summary>6. Escala de notas y promedios</summary>
+<div class="tabla"><table><tr><th>Nota</th><th>Nivel</th><th>Color</th></tr>
+<tr><td>18 a 20</td><td>Logro destacado</td><td>Verde</td></tr><tr><td>14 a 17</td><td>Logro esperado</td><td>Azul</td></tr>
+<tr><td>11 a 13</td><td>En proceso</td><td>Naranja</td></tr><tr><td>0 a 10</td><td>En inicio (desaprobado)</td><td>Rojo</td></tr></table></div>
+<p>El <b>promedio</b> se calcula con las notas publicadas y se redondea al entero más cercano (medio punto sube). Es una referencia, no una nota final oficial.</p></details>
+
+<details><summary>7. Qué ve el alumno</summary>
+<p>Ingresa con tu enlace, su usuario y su contraseña (la cambia la primera vez). Ve su nombre, grado y sección, y una tabla con sus <b>notas publicadas</b>, conclusiones y promedios, además de los años anteriores. No ve borradores, ni notas de otros alumnos, y no puede modificar nada.</p></details>
+
+<details><summary>8. Nuevo año escolar</summary>
+<ol><li><b>Configuración → Nuevo año</b>: crea el año copiando tus aulas y grupos, sin alumnos ni notas.</li>
+<li>Cuando empiece el año, pulsa <b>Activar</b> en la fila del año nuevo.</li>
+<li>En <b>Alumnos</b>, marca <b>Sin aula este año</b> y usa <b>Trasladar</b> para ubicar a cada alumno en su aula nueva. Por ahora el traslado se hace alumno por alumno.</li>
+<li>Las notas del año anterior se conservan y el alumno las ve en su historial. Para consultar otro año, actívalo.</li></ol></details>
+
+<details><summary>9. Problemas frecuentes</summary>
+<div class="tabla"><table><tr><th>Qué pasa</th><th>Qué hacer</th></tr>
+<tr><td>El selector de aula está vacío</td><td>Aún no hay aulas. Ve a <b>Configuración → Crear aulas por lote</b>. Verifica también que el año activo sea el correcto.</td></tr>
+<tr><td>No puedo editar una nota</td><td>Está publicada. Usa <b>Ocultar publicación</b>, corrige y publica otra vez.</td></tr>
+<tr><td>La importación de Excel no funciona</td><td>Revisa que el nombre del aula sea idéntico al del sistema, y que la primera fila diga <i>Aula, Apellidos, Nombres</i>.</td></tr>
+<tr><td>Un alumno olvidó su contraseña</td><td>En <b>Alumnos</b>, pulsa <b>Nueva clave</b> y entrégale la temporal.</td></tr>
+<tr><td>Perdí el archivo de credenciales</td><td>No se puede recuperar. Usa <b>Nueva clave</b> para cada alumno afectado.</td></tr>
+<tr><td>"Sesión vencida"</td><td>Vuelve a ingresar. Se cierra tras 30 minutos sin actividad.</td></tr>
+<tr><td>"Tu plan permite hasta N alumnos"</td><td>Llegaste al máximo de tu licencia. Contacta a tu proveedor para ampliarlo.</td></tr>
+<tr><td>Olvidé mi contraseña</td><td>Pídele a tu proveedor que la restablezca.</td></tr>
+<tr><td>Un alumno no ve sus notas</td><td>Revisa que estén <b>publicadas</b> en ese bimestre y que haya iniciado con el código, usuario y contraseña correctos.</td></tr></table></div></details>
+
+<details><summary>10. Buenas prácticas</summary>
+<ul><li>Guarda el archivo de credenciales en un lugar privado y no lo compartas por grupos de mensajería.</li>
+<li>No compartas tu contraseña. Cámbiala si sospechas que alguien la conoce.</li>
+<li>Haz un respaldo antes de publicar notas de un bimestre.</li>
+<li>Revisa los <b>pendientes</b> antes de publicar.</li>
+<li>Cierra sesión al terminar.</li>
+<li>Estos son datos de menores de edad: úsalos solo para fines escolares.</li></ul></details>
+</main>
+<p id="msg" role="status"></p>
+<script src="assets/js/colegio.js"></script><script src="assets/js/config.js"></script><script src="assets/js/api.js"></script><script src="assets/js/app.js"></script><script src="assets/js/auth.js"></script>
+<script>
+hacer(async () => { if (await exigir('DOCENTE')) document.body.hidden = false; });
+$('#imprimir').onclick = () => { document.querySelectorAll('.manual details').forEach(d => d.open = true); window.print(); };
+</script>
+</body></html>
