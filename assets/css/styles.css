@@ -73,3 +73,9 @@ background:radial-gradient(600px 400px at 12% 15%,color-mix(in srgb,var(--marca)
 dialog{max-height:90vh;overflow:auto}.mini-t td,.mini-t th{font-size:.9rem}
 .colegio{font-weight:700;font-size:1rem;line-height:1.2}
 #perfil small{display:block;opacity:.85;margin-bottom:4px}
+.manual{max-width:860px}.manual details{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra);padding:6px 18px;margin-bottom:12px}
+.manual summary{cursor:pointer;font-weight:700;font-size:1.05rem;padding:10px 0}.manual h3{margin:16px 0 4px;font-size:1rem}
+.manual ol,.manual ul{padding-left:22px}.manual li{margin:3px 0}.manual .tabla{margin:8px 0 14px}
+kbd{background:#eef1fb;border:1px solid var(--linea);border-radius:5px;padding:1px 6px;font-size:.85rem}
+.barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+@media print{header,.barra button,#msg{display:none!important}.manual details{box-shadow:none;border:1px solid #ccc;break-inside:avoid-page}}
